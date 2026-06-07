@@ -76,7 +76,7 @@ The project runs through `run.py`, which calls the main extraction logic in `src
 The workflow is:
 
 1. Load the database connection string from `.env`
-2. Read the SQL query from `sql/eco-exract.sql`
+2. Read the SQL query from `sql/eco-extract.sql`
 3. Connect to the Supabase PostgreSQL database
 4. Execute the ecommerce extract query
 5. Load the result into a Pandas DataFrame
@@ -87,7 +87,7 @@ The workflow is:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Digi-Daktari/Ecommerce_SQL.git
 cd Ecommerce_SQL
 ```
 
