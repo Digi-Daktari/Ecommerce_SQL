@@ -1,0 +1,10 @@
+data/*.csv
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-tmp/
+pytest-cache-files-*/
+venv/
+.DS_Store
+eco-extract-env/
